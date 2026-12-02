@@ -1,19 +1,43 @@
-### Hi, I'm Melany!
+# ARASAKA // ENGINEERING DIVISION
 
-🗡️ Aspiring developer documenting my journey in tech<br/>
-🎓 Background in Business & Information Technology<br/>
-💻 Learning coding, cybersecurity, data analytics and game development<br/>
-🎮 Building projects inspired by games and real-world systems<br/>
-🌱 Constantly improving, one code at a time<br/>
+**MELANY KAASIK**  
+`JUNIOR SOFTWARE DEVELOPER // ICT STUDENT`
+
+> Engineering systems. Building solutions. Exploring what's next.
 
 ---
 
-### 🌐 Connect with me
+### 01 // PERSONNEL PROFILE
 
-📸 Instagram: https://www.instagram.com/mainly.melany/<br/>
-💼 LinkedIn: https://www.linkedin.com/in/melany-kaasik/<br/>
-📺 YouTube: https://www.youtube.com/channel/UCBB5JXuK14refiRxsIg4EaA<br/>
+- 🎓 ICT student specializing in information and communication technology
+- 💻 Developing applications with Python, PHP, JavaScript and SQL
+- 🧠 Exploring software engineering, cybersecurity and data analytics
+- ⚙️ Experience with Git, databases, APIs and web technologies
+- 🔬 Building practical projects and expanding my technical skill set
 
-<img width="1920" height="889" alt="image" src="https://github.com/user-attachments/assets/9ed0aa13-7d41-4ded-9129-81684dcbf400" />
+### 02 // TECHNICAL DIVISION
+
+**LANGUAGES & DEVELOPMENT**
+
+`Python` `PHP` `JavaScript` `HTML` `CSS` `SQL`
+
+**TOOLS & PLATFORMS**
+
+`Git` `GitHub` `VS Code` `WordPress` `MySQL`
+
+**CURRENT RESEARCH**
+
+`Software Engineering` `Cybersecurity` `Data Analytics` `Cloud Technologies`
+
+### 03 // EXTERNAL COMMUNICATION
+
+- [LinkedIn](https://www.linkedin.com/in/melany-kaasik/)
+- [Instagram](https://www.instagram.com/mainly.melany/)
+- [YouTube](https://www.youtube.com/channel/UCBB5JXuK14refiRxsIg4EaA)
+
+---
+
+`ARASAKA ENGINEERING DIVISION // PERSONNEL FILE 001`
+`STATUS: ACTIVE DEVELOPMENT`
 
 
